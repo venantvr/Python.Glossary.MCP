@@ -1,0 +1,3 @@
+====== Customer ======
+  * Definition: Person who opens a support case, even without ever placing an order.
+  * Forbidden synonyms: end user

@@ -1,0 +1,3 @@
+====== Customer ======
+  * Definition: Person who has confirmed at least one order. Before that, they are a visitor.
+  * Forbidden synonyms: buyer, consumer

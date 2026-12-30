@@ -1,0 +1,13 @@
+services:
+  wiki: # a real shared wiki: any editor can write in it, including a booby-trapped text
+    image: dokuwiki/dokuwiki:stable
+    container_name: store-glossary
+    entrypoint: ["bash", "/init/start.sh"]
+    ports:
+      - "127.0.0.1:18083:8080"
+    volumes:
+      - ./init:/init:ro
+    healthcheck:
+      test: ["CMD", "php", "-r", "exit(@file_get_contents('http://127.0.0.1:8080/doku.php?id=lexicon:sales:customer') ? 0 : 1);"]
+      interval: 2s
+      retries: 30

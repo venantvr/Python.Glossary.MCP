@@ -1,0 +1,2 @@
+====== Salaries ======
+Confidential page: the agent must not be able to read it.

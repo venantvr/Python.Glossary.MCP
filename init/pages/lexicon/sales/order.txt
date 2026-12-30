@@ -1,0 +1,3 @@
+====== Order ======
+  * Definition: Cart confirmed by a customer. It commits the shop and never becomes a cart again.
+  * Forbidden synonyms: purchase, booking

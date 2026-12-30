@@ -1,0 +1,3 @@
+====== Cart ======
+  * Definition: List of items chosen but not ordered yet. It does not reserve any stock.
+  * Forbidden synonyms: basket, draft order

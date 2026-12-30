@@ -1,0 +1,3 @@
+====== Settlement ======
+  * Definition: Money collected for an order, confirmed by the bank.
+  * Forbidden synonyms: transaction, deposit
