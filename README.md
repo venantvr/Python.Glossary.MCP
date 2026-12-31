@@ -90,7 +90,7 @@ For another DokuWiki, set `WIKI_URL`. For Confluence or Notion, rewrite `call()`
 
 ## Limits
 
-- **The filter is an aid, not a guarantee.** It looks for known phrases, and an attacker can always find others. The real protection is to give the agent few powers: see [Python.LLM.Taint](https://github.com/venantvr/Python.LLM.Taint).
+- **The filter is an aid, not a guarantee.** It looks for known phrases, and an attacker can always find others. The real protection is to give the agent few powers: see [Python.LLM.Taint](https://github.com/venantvr-careflow/Python.LLM.Taint).
 - The check looks at words, not at meaning. “Buyer” is refused even in a sentence where it would be right.
 
 ---
